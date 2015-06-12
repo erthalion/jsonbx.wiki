@@ -10,10 +10,6 @@
 >        {"a": {"b":1, "c":2}}
 >     (1 row)
 
-* [jsonb_pointer](http://tools.ietf.org/html/rfc6901)
-
-* [jsonb_patch](http://tools.ietf.org/html/rfc6902)
-
 * Check for key existence in an indexable way (something, that may be called `jsonb_exist_path`)
 
 >     select '{"a": {"b": {"c": 1}}}'::jsonb ? ARRAY['a', 'b', 'c']
@@ -53,3 +49,7 @@
 >     --------------------------
 >       {"a": 2, "g": [4, 5]}
 >     (1 row)
+
+* [jsonb_pointer](http://tools.ietf.org/html/rfc6901)
+
+* [jsonb_patch](http://tools.ietf.org/html/rfc6902)
